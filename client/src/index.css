@@ -1,0 +1,397 @@
+/* ==========================================================================
+   COMPLEX VIBRANT PREMIUM LUXURY STYLESHEET
+   ========================================================================== */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  border-radius: 0px !important; /* Preserves elite architectural edge */
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background: #FBF9F6 !important; /* Warm, rich ivory canvas */
+  color: #111625 !important;      /* Deep navy charcoal text */
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.container {
+  max-width: 1200px !important;
+  margin: 0 auto;
+  padding: 5rem 2rem !important;
+}
+
+/* ==========================================================================
+   VIBRANT HIGH-CONTRAST NAVIGATION
+   ========================================================================== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #111625 !important; /* Premium deep dark navy */
+  color: #FFFFFF !important;
+  padding: 1.5rem 3rem !important;
+  border-bottom: 3px solid #9E2A2B !important; /* Vibrant crimson structural baseline */
+}
+
+.brand {
+  font-size: 1.4rem !important;
+  font-weight: 800 !important;
+  text-transform: uppercase;
+  letter-spacing: 0.25em !important;
+  color: #FFFFFF !important;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 2rem !important;
+}
+
+.nav-links a {
+  color: #E2E4E9 !important;
+  font-weight: 500 !important;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #D4AF37 !important; /* Shifts to glowing champagne gold on hover */
+}
+
+.nav-user {
+  color: #A0A5B1 !important;
+  font-size: 0.8rem !important;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.link-btn {
+  background: none !important;
+  border: none !important;
+  color: #FC8181 !important; /* Striking coral alert red */
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  cursor: pointer;
+  font-size: 0.8rem !important;
+  font-weight: 600;
+}
+
+/* ==========================================================================
+   PREMIUM PRODUCT GRID MATRIX
+   ========================================================================== */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)) !important;
+  gap: 3.5rem 2rem !important;
+  margin-top: 3rem !important;
+}
+
+.product-card {
+  background: #FFFFFF !important; /* Crisp white item containers */
+  padding: 1.5rem !important;
+  border: 1px solid #EAE6DF !important; /* Warm hairline border */
+  transition: border-color 0.4s ease, transform 0.4s cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+.product-card:hover {
+  border-color: #9E2A2B !important; /* Border ignites to vibrant crimson */
+  transform: translateY(-4px) !important;
+}
+
+.product-card img {
+  width: 100%;
+  height: 300px !important;
+  object-fit: cover !important;
+  margin-bottom: 1.25rem !important;
+}
+
+.product-card h3 {
+  font-size: 1rem !important;
+  font-weight: 700 !important;
+  color: #111625 !important;
+  margin-bottom: 0.5rem !important;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.price {
+  font-weight: 700 !important;
+  font-size: 1.1rem !important;
+  color: #9E2A2B !important; /* Pricing highlighted in structural crimson */
+}
+
+/* ==========================================================================
+   VIBRANT LUXURY DETAIL VIEW
+   ========================================================================== */
+.product-detail {
+  display: flex;
+  gap: 4rem !important;
+  flex-wrap: wrap;
+  background: #FFFFFF !important;
+  padding: 3rem !important;
+  border: 1px solid #EAE6DF !important;
+  margin-top: 2rem !important;
+}
+
+.product-detail img {
+  width: 440px !important;
+  height: 520px !important;
+  object-fit: cover !important;
+  border: 1px solid #EAE6DF !important;
+}
+
+.product-detail-info {
+  flex: 1;
+  min-width: 300px;
+}
+
+.product-detail-info h1 {
+  font-size: 2.25rem !important;
+  font-weight: 800 !important;
+  color: #111625 !important;
+  text-transform: uppercase;
+  letter-spacing: -0.01em;
+  margin-bottom: 1rem !important;
+}
+
+.product-detail-info p {
+  margin: 1.5rem 0 !important;
+  color: #4A4F5C !important;
+  line-height: 1.7 !important;
+  font-size: 1rem;
+}
+
+.stock {
+  color: #D4AF37 !important; /* Status signaled in champagne gold */
+  font-weight: 700;
+  font-size: 0.85rem !important;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.qty-row {
+  display: flex;
+  align-items: center;
+  gap: 1rem !important;
+  margin: 2.5rem 0 !important;
+}
+
+.qty-row input {
+  width: 75px !important;
+  padding: 0.8rem !important;
+  border: 2px solid #111625 !important; /* Bold framing counterweights */
+  font-weight: 700;
+  text-align: center;
+}
+
+/* ==========================================================================
+   VIBRANT HERO ACTIONS (BUTTONS)
+   ========================================================================== */
+.btn-primary {
+  background: #9E2A2B !important; /* Energetic luxury crimson wine */
+  color: #FFFFFF !important;
+  border: 2px solid #9E2A2B !important;
+  padding: 1.1rem 2.2rem !important;
+  font-weight: 700 !important;
+  font-size: 0.9rem !important;
+  text-transform: uppercase;
+  letter-spacing: 0.15em !important;
+  cursor: pointer;
+  transition: background 0.3s ease, border-color 0.3s ease;
+}
+
+.btn-primary:hover {
+  background: #111625 !important; /* Swaps to dark deep navy */
+  border-color: #111625 !important;
+}
+
+.btn-primary:disabled {
+  background: #CBD5E1 !important;
+  border-color: #CBD5E1 !important;
+  color: #64748B !important;
+  cursor: not-allowed;
+}
+
+.btn-secondary {
+  background: transparent !important;
+  color: #111625 !important;
+  border: 2px solid #111625 !important;
+  padding: 1.1rem 2.2rem !important;
+  font-weight: 700 !important;
+  font-size: 0.9rem !important;
+  text-transform: uppercase;
+  letter-spacing: 0.15em !important;
+  cursor: pointer;
+  transition: color 0.3s ease, border-color 0.3s ease;
+}
+
+.btn-secondary:hover {
+  color: #9E2A2B !important;
+  border-color: #9E2A2B !important;
+}
+
+/* ==========================================================================
+   DYNAMIC FORM SYSTEM
+   ========================================================================== */
+.auth-form {
+  max-width: 460px !important;
+  margin: 4rem auto !important;
+  background: #FFFFFF !important;
+  padding: 3.5rem !important;
+  border-top: 6px solid #9E2A2B !important; /* Highlight stripe on the form factor */
+  border-left: 1px solid #EAE6DF !important;
+  border-right: 1px solid #EAE6DF !important;
+  border-bottom: 1px solid #EAE6DF !important;
+}
+
+.auth-form h1 {
+  font-size: 1.75rem !important;
+  font-weight: 800 !important;
+  color: #111625 !important;
+  text-transform: uppercase;
+  margin-bottom: 2rem !important;
+}
+
+.auth-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem !important;
+}
+
+.auth-form input {
+  padding: 1rem !important;
+  border: 1px solid #CBD5E1 !important;
+  font-size: 0.95rem !important;
+  transition: border-color 0.3s ease;
+}
+
+.auth-form input:focus {
+  outline: none !important;
+  border-color: #9E2A2B !important; /* Interactive red focused states */
+}
+
+/* ==========================================================================
+   LINEAR ACCENTUATED CART MATRIX
+   ========================================================================== */
+.cart-page h1 {
+  font-size: 2rem !important;
+  font-weight: 800 !important;
+  text-transform: uppercase;
+  color: #111625 !important;
+  margin-bottom: 3rem !important;
+  border-bottom: 4px solid #111625;
+  padding-bottom: 0.75rem;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  gap: 2rem !important;
+  background: #FFFFFF !important;
+  padding: 1.5rem !important;
+  border: 1px solid #EAE6DF !important;
+  margin-bottom: 1rem !important;
+  transition: border-color 0.3s ease;
+}
+
+.cart-item:hover {
+  border-color: #D4AF37 !important; /* Gold trim interactive feedback */
+}
+
+.cart-item img {
+  width: 90px !important;
+  height: 110px !important;
+  object-fit: cover !important;
+}
+
+.cart-item-info h3 {
+  font-size: 1.1rem !important;
+  font-weight: 700 !important;
+  text-transform: uppercase;
+  color: #111625 !important;
+}
+
+.cart-item input {
+  width: 60px !important;
+  padding: 0.5rem !important;
+  border: 1px solid #CBD5E1 !important;
+  text-align: center;
+}
+
+.cart-item-subtotal {
+  font-weight: 700 !important;
+  font-size: 1.1rem !important;
+  color: #9E2A2B !important;
+  text-align: right;
+  min-width: 100px !important;
+}
+
+.cart-total {
+  margin-top: 3rem !important;
+  text-align: right;
+  background: #111625 !important; /* Solid block highlight calculation panel */
+  color: #FFFFFF !important;
+  padding: 2.5rem !important;
+}
+
+.cart-total h2 {
+  font-size: 1.75rem !important;
+  font-weight: 800 !important;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 1.5rem !important;
+}
+
+/* ==========================================================================
+   TRANSACTIONAL RECEIPT & VALIDATION SIGNALS
+   ========================================================================== */
+.order-confirmation {
+  background: #FFFFFF !important;
+  padding: 3.5rem !important;
+  max-width: 650px !important;
+  margin: 0 auto;
+  border: 2px solid #111625 !important;
+}
+
+.order-id {
+  font-family: monospace;
+  background: #9E2A2B !important; /* Solid dynamic badge background colors */
+  color: #FFFFFF !important;
+  padding: 0.6rem 1.2rem !important;
+  font-weight: 700;
+  font-size: 0.95rem !important;
+  display: inline-block;
+  margin: 1rem 0 2rem !important;
+}
+
+.order-summary-card {
+  background: #FBF9F6 !important;
+  padding: 1.75rem !important;
+  border-left: 4px solid #D4AF37 !important; /* Gold side-highlight border */
+  margin-bottom: 1.5rem !important;
+}
+
+.status-msg {
+  text-align: center;
+  margin-top: 5rem !important;
+  color: #111625 !important;
+  font-weight: 700;
+  font-size: 1.1rem !important;
+  text-transform: uppercase;
+}
+
+.status-msg.error {
+  color: #FFFFFF !important;
+  background: #9E2A2B !important; /* High visibility alert blocking */
+  padding: 1rem 2rem !important;
+  display: inline-block;
+}
